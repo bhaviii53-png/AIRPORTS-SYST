@@ -1,0 +1,7 @@
+{
+  "name": "SkyCommand: Airport Operations Portal",
+  "description": "A comprehensive operational dashboard for airport officers to manage flight details, staff schedules, and emergency response services with integrated AI analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
